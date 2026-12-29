@@ -1,0 +1,7 @@
+# Only used by Cloudflare Pages. Other hosts ignore this file.
+/*
+  Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+/download/*
+  Content-Type: application/vnd.android.package-archive
