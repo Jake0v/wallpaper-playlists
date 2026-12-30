@@ -30,27 +30,32 @@
   <a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="../img/logo.svg#logo"/></svg><span>Wallpaper Playlists</span></a>
   <nav class="jump"><a href="#install">Instalacja</a><a href="#questions">Pytania</a><a href="#download">Pobierz</a></nav>
   <nav class="langs" aria-label="Język"><a href="../" lang="en" hreflang="en" aria-label="English" title="English">EN</a><a href="../uk/" lang="uk" hreflang="uk" aria-label="Українська" title="Українська">УКР</a><a href="./" lang="pl" hreflang="pl" aria-label="Polski" title="Polski" aria-current="page">PL</a></nav>
+  <button class="tip-button" type="button" popovertarget="tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg>Napiwek</button>
 </header>
 
 <main id="main">
 <section class="hero">
-  <div class="hero-text">
-    <h1>Twoje tapety jak playlisty</h1>
-    <p class="lead">Dodaj do playlist własne obrazy. Za każdym razem, gdy włączasz ekran, czeka na nim następna tapeta.</p>
-    <p class="device" id="device" hidden data-iphone="Wygląda na to, że to iPhone lub iPad. Ta aplikacja jest tylko na Androida i nie da się jej tu zainstalować." data-computer="Wygląda na to, że to komputer. Ta aplikacja jest tylko na telefony z Androidem. Otwórz tę stronę w telefonie:"><span></span> <b hidden>Jake0v.github.io</b></p>
-    <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Pobierz na Androida</a>
-    <p class="facts">Wersja 2.9.1 · 0,7 MB · Android 9 lub nowszy</p>
-    <p class="facts">Za darmo. Bez reklam, kont i dostępu do internetu.</p>
-  </div>
+  <p class="name">Wallpaper Playlists</p>
+  <h1>Twoje tapety jak playlisty</h1>
+  <p class="lead">Dodaj do playlist własne obrazy. Za każdym razem, gdy włączasz ekran, czeka na nim następna tapeta.</p>
+  <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Pobierz na Androida</a>
+  <p class="facts">Wersja 2.9.1 · 0,7 MB · Android 9 lub nowszy<br>Za darmo. Bez reklam, kont i dostępu do internetu.</p>
+  <p class="device" id="device" hidden data-iphone="Wygląda na to, że to iPhone lub iPad. Ta aplikacja jest tylko na Androida i nie da się jej tu zainstalować." data-computer="Wygląda na to, że to komputer. Ta aplikacja jest tylko na telefony z Androidem. Otwórz tę stronę w telefonie:"><span></span> <b hidden>Jake0v.github.io</b></p>
   <div class="stage">
-    <button class="phone" id="phone" type="button" aria-label="Wyłącz i ponownie włącz telefon">
-      <img src="../img/wall-1.webp" width="540" height="1190" alt="">
-    </button>
+    <div class="fan">
+      <img class="side left" id="before" src="../img/wall-6.webp" width="540" height="1190" alt="">
+      <img class="side right" id="after" src="../img/wall-2.webp" width="540" height="1190" alt="">
+      <button class="phone" id="phone" type="button" aria-label="Wyłącz i ponownie włącz telefon">
+        <img src="../img/wall-1.webp" width="540" height="1190" alt="">
+      </button>
+    </div>
     <p class="hint" id="hint" hidden>Dotknij telefonu. Włączy się z następną tapetą.</p>
   </div>
 </section>
 
-<section aria-labelledby="t-features">
+<section class="statement"><p><span>Nie ma w niej gotowych obrazów, bo powstała dla Twoich: dla zdjęć, które robisz, grafik, które zapisujesz, i tapet, które już lubisz.</span></p></section>
+
+<section class="tour" id="tour" aria-labelledby="t-features">
   <h2 id="t-features">Co potrafi</h2>
   <div class="cards">
     <article class="card shot-card ">
@@ -74,54 +79,66 @@
 
 <section aria-labelledby="t-more">
   <h2 id="t-more">A także</h2>
-  <dl class="more card">
-    <div><dt>Single</dt><dd>Zachowaj osobno tapety, które lubisz, i ustaw dowolną z nich kilkoma dotknięciami.</dd></div>
-    <div><dt>Udostępnianie playlist</dt><dd>Wyślij znajomemu całą playlistę w jednym pliku. Aby ją otworzyć, znajomy potrzebuje tej aplikacji.</dd></div>
-    <div><dt>Kopia zapasowa</dt><dd>Zapisz wszystko w jednym pliku i przywróć na tym lub nowym telefonie.</dd></div>
-    <div><dt>Cofanie</dt><dd>Usunięte tapety są jeszcze przez 30 dni w „Ostatnio usuniętych”.</dd></div>
-    <div><dt>Pamięć</dt><dd>Sprawdzaj, ile miejsca zajmują tapety, i zmniejszaj te, które są dużo większe niż ekran.</dd></div>
-    <div><dt>Jasny i ciemny wygląd</dt><dd>Po polsku, angielsku i ukraińsku.</dd></div>
-  </dl>
-  <p class="note">Warto wiedzieć: aplikacja nie zawiera obrazów. Jest przeznaczona dla tapet, które już masz.</p>
-</section>
-
-<section id="download" aria-labelledby="t-download">
-  <div class="card get">
-    <h2 id="t-download">Pobierz</h2>
-    <dl class="data">
-      <div><dt>Wersja</dt><dd>2.9.1</dd></div>
-      <div><dt>Rozmiar</dt><dd>0,7 MB</dd></div>
-      <div><dt>Wymaga</dt><dd>Android 9 lub nowszy</dd></div>
-    </dl>
-    <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Pobierz plik APK</a>
-    <p class="only">Tylko na Androida. Nie na iPhone’a, iPada ani komputer.</p>
-    <div class="hash">
-      <h3>SHA-256 pliku</h3>
-      <p><code id="hash">63f3b3bab7450e319704cc8b6c6735ed2dc9ef829aa64d75f846ee729b60ace6</code></p>
-      <button class="pill small" id="copy" type="button" hidden data-done="Skopiowano">Kopiuj</button>
-      <p class="dim">Dzięki tej liczbie możesz sprawdzić, czy Twój plik jest dokładnie taki jak na tej stronie. Na komputerze z systemem Windows pokazuje ją polecenie Get-FileHash.</p>
-      <p class="dim">Plik: WallpaperPlaylists-2.9.1.apk</p>
-    </div>
+  <div class="tiles">
+    <article class="card tile share"><div class="words"><h3>Udostępnianie playlist</h3><p>Wyślij znajomemu całą playlistę w jednym pliku. Aby ją otworzyć, znajomy potrzebuje tej aplikacji.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile undo"><div class="words"><h3>Cofanie</h3><p>Usunięte tapety są jeszcze przez 30 dni w „Ostatnio usuniętych”.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile singles"><div class="words"><h3>Single</h3><p>Zachowaj osobno tapety, które lubisz, i ustaw dowolną z nich kilkoma dotknięciami.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile theme"><div class="words"><h3>Jasny i ciemny wygląd</h3><p>Po polsku, angielsku i ukraińsku.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile backup"><div class="words"><h3>Kopia zapasowa</h3><p>Zapisz wszystko w jednym pliku i przywróć na tym lub nowym telefonie.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile storage"><div class="words"><h3>Pamięć</h3><p>Sprawdzaj, ile miejsca zajmują tapety, i zmniejszaj te, które są dużo większe niż ekran.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
   </div>
 </section>
 
-<section id="install" aria-labelledby="t-install">
-  <h2 id="t-install">Jak zainstalować</h2>
-  <p class="intro">Android ostrożnie traktuje aplikacje spoza sklepu, dlatego za pierwszym razem o kilka rzeczy zapyta. W różnych telefonach słowa mogą się trochę różnić.</p>
-  <ol class="steps">
-    <li><h3>Pobierz plik</h3><p>Przeglądarka może ostrzec, że plik może być szkodliwy. Takie ostrzeżenie może się pojawić przy każdym pliku aplikacji. Jeśli pobierasz go z tej strony, wybierz pobranie mimo to.</p></li>
-    <li><h3>Otwórz go</h3><p>Dotknij powiadomienia o zakończonym pobieraniu albo znajdź plik w pobranych.</p></li>
-    <li><h3>Pozwól przeglądarce instalować aplikacje</h3><p>Jeśli Android powie, że z tego źródła nie można instalować nieznanych aplikacji, otwórz ustawienia, włącz „Zezwalaj z tego źródła” i wróć. Jeśli nie pojawi się pytanie o instalację, otwórz plik jeszcze raz.</p></li>
-    <li><h3>Dotknij „Zainstaluj”</h3><p>Google Play Protect może jeszcze nie znać tej aplikacji i zaproponować jej skanowanie. Możesz się zgodzić. Jeśli powie, że aplikacja jest szkodliwa, nie instaluj jej i napisz do mnie.</p></li>
-    <li><h3>Wyłącz zezwolenie</h3><p>Przeglądarka już go nie potrzebuje, więc możesz z powrotem wyłączyć „Zezwalaj z tego źródła”. Aplikacja będzie działać dalej.</p></li>
-  </ol>
-  <p class="note">Aby zaktualizować aplikację, zainstaluj nową wersję na starej. Tapety, playlisty i ustawienia zostaną. Nie odinstalowuj najpierw starej wersji, bo to by je usunęło.</p>
+<section class="night" id="privacy" aria-labelledby="t-privacy">
+  <p class="name">Prywatność</p>
+  <h2 id="t-privacy">Nie łączy się z internetem.</h2>
+  <p class="lead">Aplikacja nie zbiera żadnych danych o Tobie. Nie ma kont, reklam ani statystyk i w ogóle nie ma dostępu do internetu. Obrazy zostają w telefonie, chyba że zechcesz je udostępnić lub zapisać gdzie indziej. Ta strona nie używa plików cookie ani narzędzi śledzących.</p>
+  <a class="pill" href="privacy.html">Przeczytaj politykę prywatności</a>
 </section>
 
-<section id="questions" aria-labelledby="t-faq">
-  <h2 id="t-faq">Pytania i odpowiedzi</h2>
-  <div class="card faq">
-    <details><summary>Ile kosztuje?</summary><p>Nic. W aplikacji nie ma reklam ani zakupów.</p></details>
+<section id="download" class="get" aria-labelledby="t-download">
+  <img class="icon" src="../img/icon.svg" width="112" height="112" alt="">
+  <h2 id="t-download">Pobierz</h2>
+  <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Pobierz plik APK</a>
+  <p class="dim">Tylko na Androida. Nie na iPhone’a, iPada ani komputer.</p>
+  <dl class="data">
+    <div><dt>Wersja</dt><dd>2.9.1</dd></div>
+    <div><dt>Rozmiar</dt><dd>0,7 MB</dd></div>
+    <div><dt>Wymaga</dt><dd>Android 9 lub nowszy</dd></div>
+  </dl>
+  <div class="card hash">
+    <h3>SHA-256 pliku</h3>
+    <p class="number"><code id="hash">63f3b3bab7450e319704cc8b6c6735ed2dc9ef829aa64d75f846ee729b60ace6</code></p>
+    <button class="pill small" id="copy" type="button" hidden data-done="Skopiowano">Kopiuj</button>
+    <p class="dim">Dzięki tej liczbie możesz sprawdzić, czy Twój plik jest dokładnie taki jak na tej stronie. Na komputerze z systemem Windows pokazuje ją polecenie Get-FileHash.</p>
+    <p class="dim">Plik: WallpaperPlaylists-2.9.1.apk</p>
+  </div>
+</section>
+
+<section id="install" class="split" aria-labelledby="t-install">
+  <div class="aside">
+    <h2 id="t-install">Jak zainstalować</h2>
+    <p class="dim">Android ostrożnie traktuje aplikacje spoza sklepu, dlatego za pierwszym razem o kilka rzeczy zapyta. W różnych telefonach słowa mogą się trochę różnić.</p>
+  </div>
+  <div>
+    <ol class="steps">
+      <li><h3>Pobierz plik</h3><p>Przeglądarka może ostrzec, że plik może być szkodliwy. Takie ostrzeżenie może się pojawić przy każdym pliku aplikacji. Jeśli pobierasz go z tej strony, wybierz pobranie mimo to.</p></li>
+      <li><h3>Otwórz go</h3><p>Dotknij powiadomienia o zakończonym pobieraniu albo znajdź plik w pobranych.</p></li>
+      <li><h3>Pozwól przeglądarce instalować aplikacje</h3><p>Jeśli Android powie, że z tego źródła nie można instalować nieznanych aplikacji, otwórz ustawienia, włącz „Zezwalaj z tego źródła” i wróć. Jeśli nie pojawi się pytanie o instalację, otwórz plik jeszcze raz.</p></li>
+      <li><h3>Dotknij „Zainstaluj”</h3><p>Google Play Protect może jeszcze nie znać tej aplikacji i zaproponować jej skanowanie. Możesz się zgodzić. Jeśli powie, że aplikacja jest szkodliwa, nie instaluj jej i napisz do mnie.</p></li>
+      <li><h3>Wyłącz zezwolenie</h3><p>Przeglądarka już go nie potrzebuje, więc możesz z powrotem wyłączyć „Zezwalaj z tego źródła”. Aplikacja będzie działać dalej.</p></li>
+    </ol>
+    <p class="note">Aby zaktualizować aplikację, zainstaluj nową wersję na starej. Tapety, playlisty i ustawienia zostaną. Nie odinstalowuj najpierw starej wersji, bo to by je usunęło.</p>
+  </div>
+</section>
+
+<section id="questions" class="split" aria-labelledby="t-faq">
+  <div class="aside">
+    <h2 id="t-faq">Pytania i odpowiedzi</h2>
+    <p class="dim">Masz problem lub pomysł? Napisz do mnie: <a href="mailto:wallpaper.playlist@gmail.com">wallpaper.playlist@gmail.com</a></p>
+  </div>
+  <div class="faq">
+    <details><summary>Ile kosztuje?</summary><p>Nic. W aplikacji nie ma reklam ani zakupów. Jeśli Ci się podoba, możesz <button class="as-link" type="button" popovertarget="tip">zostawić napiwek</button>. Jest dobrowolny i niczego nie odblokowuje: każdy ma tę samą aplikację.</p></details>
     <details><summary>Tapeta przestała się zmieniać. Co zrobić?</summary><p>Niektóre telefony zatrzymują aplikacje w tle, aby oszczędzać baterię. Otwórz ustawienia telefonu, znajdź wśród aplikacji Wallpaper Playlists i zezwól jej na działanie w tle. Sprawdź też w aplikacji, czy zmiana nie jest wstrzymana i czy nie czeka na koniec oszczędzania baterii.</p></details>
     <details><summary>Dlaczego działa w tle?</summary><p>Aby zmienić tapetę w chwili wyłączenia ekranu, tak by następna była gotowa, gdy go włączysz. Android informuje o tym tylko działające aplikacje. Działa tylko wtedy, gdy playlista jest w użyciu, i w każdej chwili można ją wstrzymać.</p></details>
     <details><summary>Czy aplikacja widzi wszystkie moje obrazy?</summary><p>Nie. Widzi tylko obrazy, które jej przekażesz, i wybrane przez Ciebie foldery. Nie ma też dostępu do internetu, więc nie może ich nigdzie wysłać.</p></details>
@@ -132,28 +149,19 @@
   </div>
 </section>
 
-<section id="news" aria-labelledby="t-news">
-  <h2 id="t-news">Co nowego</h2>
+<section id="news" class="split" aria-labelledby="t-news">
+  <div class="aside"><h2 id="t-news">Co nowego</h2></div>
   <div class="news"><article><h3>2.9.1 <span class="date">29 grudnia 2026 r.</span></h3><ul><li>Aplikacja ma teraz ostateczny podpis. Instaluje się na wszystkich starszych wersjach.</li></ul></article>
 <article><h3>2.9 <span class="date">29 grudnia 2026 r.</span></h3><ul><li>Porę w harmonogramie można wyłączyć bez usuwania.</li><li>Aplikacja zauważa uszkodzone obrazy i ich nie dodaje.</li><li>Aplikacja ostrzega, gdy pamięć telefonu jest pełna.</li><li>Kopia zapasowa zawiera też ustawienia aplikacji, na przykład motyw i język.</li></ul></article>
 <article><h3>2.8 <span class="date">29 grudnia 2026 r.</span></h3><ul><li>Playlista może obserwować folder w telefonie i sama dodawać z niego nowe obrazy.</li></ul></article></div>
 </section>
 
-<section class="pair">
-  <div class="card" id="support">
-    <h2>Wesprzyj aplikację</h2>
-    <p>Wallpaper Playlists jest za darmo i pozostanie bez reklam. Jeśli Ci się podoba, możesz ją wesprzeć darowizną. To dobrowolne i niczego nie odblokowuje: każdy ma tę samą aplikację.</p>
-    <a class="pill" href="https://ko-fi.com/wallpaperplaylists" rel="noopener noreferrer">Wesprzyj</a>
-    <p class="dim">Otworzy się inna strona z własną polityką prywatności.</p>
-    <p>Masz problem lub pomysł? Napisz do mnie: <a href="mailto:wallpaper.playlist@gmail.com">wallpaper.playlist@gmail.com</a></p>
-  </div>
-  <div class="card" id="privacy">
-    <h2>Prywatność</h2>
-    <p>Aplikacja nie zbiera żadnych danych o Tobie. Nie ma kont, reklam ani statystyk i w ogóle nie ma dostępu do internetu. Obrazy zostają w telefonie, chyba że zechcesz je udostępnić lub zapisać gdzie indziej.</p>
-    <p>Ta strona nie używa plików cookie ani narzędzi śledzących.</p>
-    <a class="pill" href="privacy.html">Przeczytaj politykę prywatności</a>
-  </div>
-</section>
+<div class="sheet" id="tip" popover aria-labelledby="t-tip">
+  <h2 id="t-tip">Wesprzyj aplikację</h2>
+  <p>Wallpaper Playlists jest za darmo i pozostanie bez reklam. Jeśli Ci się podoba, możesz zostawić napiwek. Jest dobrowolny i niczego nie odblokowuje: każdy ma tę samą aplikację.</p>
+  <div class="ways"><a class="way" href="https://ko-fi.com/wallpaperplaylists" rel="noopener noreferrer"><b>Zostaw napiwek</b><span>ko-fi.com</span></a></div>
+  <p class="dim">Otworzy się inna strona z własną polityką prywatności.</p>
+</div>
 </main>
 
 <footer>

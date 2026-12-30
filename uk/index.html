@@ -30,27 +30,32 @@
   <a class="brand" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="../img/logo.svg#logo"/></svg><span>Wallpaper Playlists</span></a>
   <nav class="jump"><a href="#install">Встановлення</a><a href="#questions">Запитання</a><a href="#download">Завантажити</a></nav>
   <nav class="langs" aria-label="Мова"><a href="../" lang="en" hreflang="en" aria-label="English" title="English">EN</a><a href="./" lang="uk" hreflang="uk" aria-label="Українська" title="Українська" aria-current="page">УКР</a><a href="../pl/" lang="pl" hreflang="pl" aria-label="Polski" title="Polski">PL</a></nav>
+  <button class="tip-button" type="button" popovertarget="tip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.9a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg>Донат</button>
 </header>
 
 <main id="main">
 <section class="hero">
-  <div class="hero-text">
-    <h1>Ваші шпалери як плейлисти</h1>
-    <p class="lead">Додайте в плейлисти власні зображення. Щоразу, коли ви вмикаєте екран, на ньому вже наступні шпалери.</p>
-    <p class="device" id="device" hidden data-iphone="Схоже, у вас iPhone або iPad. Цей додаток лише для Android, тут його не можна встановити." data-computer="Схоже, ви за комп’ютером. Цей додаток лише для телефонів з Android. Відкрийте цю сторінку на телефоні:"><span></span> <b hidden>Jake0v.github.io</b></p>
-    <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Завантажити для Android</a>
-    <p class="facts">Версія 2.9.1 · 0,7 МБ · Android 9 або новіший</p>
-    <p class="facts">Безкоштовно. Без реклами, облікових записів і доступу до інтернету.</p>
-  </div>
+  <p class="name">Wallpaper Playlists</p>
+  <h1>Ваші шпалери як плейлисти</h1>
+  <p class="lead">Додайте в плейлисти власні зображення. Щоразу, коли ви вмикаєте екран, на ньому вже наступні шпалери.</p>
+  <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Завантажити для Android</a>
+  <p class="facts">Версія 2.9.1 · 0,7 МБ · Android 9 або новіший<br>Безкоштовно. Без реклами, облікових записів і доступу до інтернету.</p>
+  <p class="device" id="device" hidden data-iphone="Схоже, у вас iPhone або iPad. Цей додаток лише для Android, тут його не можна встановити." data-computer="Схоже, ви за комп’ютером. Цей додаток лише для телефонів з Android. Відкрийте цю сторінку на телефоні:"><span></span> <b hidden>Jake0v.github.io</b></p>
   <div class="stage">
-    <button class="phone" id="phone" type="button" aria-label="Вимкнути й знову ввімкнути телефон">
-      <img src="../img/wall-1.webp" width="540" height="1190" alt="">
-    </button>
+    <div class="fan">
+      <img class="side left" id="before" src="../img/wall-6.webp" width="540" height="1190" alt="">
+      <img class="side right" id="after" src="../img/wall-2.webp" width="540" height="1190" alt="">
+      <button class="phone" id="phone" type="button" aria-label="Вимкнути й знову ввімкнути телефон">
+        <img src="../img/wall-1.webp" width="540" height="1190" alt="">
+      </button>
+    </div>
     <p class="hint" id="hint" hidden>Торкніться телефона. Він увімкнеться з наступними шпалерами.</p>
   </div>
 </section>
 
-<section aria-labelledby="t-features">
+<section class="statement"><p><span>У ньому немає готових зображень, бо він створений для ваших: для фото, які ви зробили, картинок, які зберегли, і шпалер, які вже любите.</span></p></section>
+
+<section class="tour" id="tour" aria-labelledby="t-features">
   <h2 id="t-features">Що він уміє</h2>
   <div class="cards">
     <article class="card shot-card ">
@@ -74,54 +79,66 @@
 
 <section aria-labelledby="t-more">
   <h2 id="t-more">А ще</h2>
-  <dl class="more card">
-    <div><dt>Сингли</dt><dd>Зберігайте окремо шпалери, які вам подобаються, і ставте будь-які з них кількома дотиками.</dd></div>
-    <div><dt>Поділитися плейлистом</dt><dd>Надішліть другові цілий плейлист одним файлом. Щоб відкрити його, другові потрібен цей додаток.</dd></div>
-    <div><dt>Резервна копія</dt><dd>Збережіть усе в один файл і відновіть на цьому або новому телефоні.</dd></div>
-    <div><dt>Скасування</dt><dd>Видалені шпалери ще 30 днів лежать у «Нещодавно видалених».</dd></div>
-    <div><dt>Пам’ять</dt><dd>Дивіться, скільки місця займають шпалери, і зменшуйте ті, що значно більші за екран.</dd></div>
-    <div><dt>Світла й темна тема</dt><dd>Українською, англійською та польською.</dd></div>
-  </dl>
-  <p class="note">Варто знати: у додатку немає готових зображень. Він створений для шпалер, які у вас уже є.</p>
-</section>
-
-<section id="download" aria-labelledby="t-download">
-  <div class="card get">
-    <h2 id="t-download">Завантажити</h2>
-    <dl class="data">
-      <div><dt>Версія</dt><dd>2.9.1</dd></div>
-      <div><dt>Розмір</dt><dd>0,7 МБ</dd></div>
-      <div><dt>Потрібен</dt><dd>Android 9 або новіший</dd></div>
-    </dl>
-    <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Завантажити APK</a>
-    <p class="only">Лише для Android. Не для iPhone, iPad чи комп’ютера.</p>
-    <div class="hash">
-      <h3>SHA-256 файлу</h3>
-      <p><code id="hash">63f3b3bab7450e319704cc8b6c6735ed2dc9ef829aa64d75f846ee729b60ace6</code></p>
-      <button class="pill small" id="copy" type="button" hidden data-done="Скопійовано">Скопіювати</button>
-      <p class="dim">За цим числом можна перевірити, що ваш файл точно такий, як на цій сторінці. На комп’ютері з Windows його показує команда Get-FileHash.</p>
-      <p class="dim">Файл: WallpaperPlaylists-2.9.1.apk</p>
-    </div>
+  <div class="tiles">
+    <article class="card tile share"><div class="words"><h3>Поділитися плейлистом</h3><p>Надішліть другові цілий плейлист одним файлом. Щоб відкрити його, другові потрібен цей додаток.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile undo"><div class="words"><h3>Скасування</h3><p>Видалені шпалери ще 30 днів лежать у «Нещодавно видалених».</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile singles"><div class="words"><h3>Сингли</h3><p>Зберігайте окремо шпалери, які вам подобаються, і ставте будь-які з них кількома дотиками.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile theme"><div class="words"><h3>Світла й темна тема</h3><p>Українською, англійською та польською.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile backup"><div class="words"><h3>Резервна копія</h3><p>Збережіть усе в один файл і відновіть на цьому або новому телефоні.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
+    <article class="card tile storage"><div class="words"><h3>Пам’ять</h3><p>Дивіться, скільки місця займають шпалери, і зменшуйте ті, що значно більші за екран.</p></div><div class="pic" aria-hidden="true"><i></i><i></i><i></i></div></article>
   </div>
 </section>
 
-<section id="install" aria-labelledby="t-install">
-  <h2 id="t-install">Як встановити</h2>
-  <p class="intro">Android обережний із додатками не з магазину, тому першого разу він дещо запитає. На різних телефонах слова можуть трохи відрізнятися.</p>
-  <ol class="steps">
-    <li><h3>Завантажте файл</h3><p>Браузер може попередити, що файл може бути шкідливим. Таке попередження може з’явитися для будь-якого файлу додатка. Якщо ви завантажили його з цієї сторінки, виберіть «усе одно завантажити».</p></li>
-    <li><h3>Відкрийте його</h3><p>Торкніться сповіщення про завершене завантаження або знайдіть файл у папці завантажень.</p></li>
-    <li><h3>Дозвольте браузеру встановлювати додатки</h3><p>Якщо Android скаже, що з цього джерела не можна встановлювати невідомі додатки, відкрийте налаштування, увімкніть «Дозволити з цього джерела» й поверніться назад. Якщо запитання про встановлення не з’явиться, відкрийте файл ще раз.</p></li>
-    <li><h3>Натисніть «Встановити»</h3><p>Google Play Захист може ще не знати цього додатка й запропонувати його перевірити. Можете погодитися. Якщо він скаже, що додаток шкідливий, не встановлюйте його й напишіть мені.</p></li>
-    <li><h3>Вимкніть дозвіл</h3><p>Браузеру він більше не потрібен, тому «Дозволити з цього джерела» можна знову вимкнути. Додаток працюватиме й далі.</p></li>
-  </ol>
-  <p class="note">Щоб оновити додаток, встановіть нову версію поверх старої. Шпалери, плейлисти й налаштування залишаться. Не видаляйте спершу стару версію: разом із нею зникне все збережене.</p>
+<section class="night" id="privacy" aria-labelledby="t-privacy">
+  <p class="name">Приватність</p>
+  <h2 id="t-privacy">Він не виходить в інтернет.</h2>
+  <p class="lead">Додаток не збирає даних про вас. У ньому немає облікових записів, реклами й статистики, і він узагалі не має доступу до інтернету. Ваші зображення залишаються на телефоні, якщо ви самі ними не поділитеся чи не збережете їх деінде. На цьому сайті немає файлів cookie й засобів стеження.</p>
+  <a class="pill" href="privacy.html">Прочитати політику конфіденційності</a>
 </section>
 
-<section id="questions" aria-labelledby="t-faq">
-  <h2 id="t-faq">Запитання й відповіді</h2>
-  <div class="card faq">
-    <details><summary>Скільки він коштує?</summary><p>Нічого. У додатку немає реклами й покупок.</p></details>
+<section id="download" class="get" aria-labelledby="t-download">
+  <img class="icon" src="../img/icon.svg" width="112" height="112" alt="">
+  <h2 id="t-download">Завантажити</h2>
+  <a class="pill signal" href="../download/WallpaperPlaylists-2.9.1.apk" download>Завантажити APK</a>
+  <p class="dim">Лише для Android. Не для iPhone, iPad чи комп’ютера.</p>
+  <dl class="data">
+    <div><dt>Версія</dt><dd>2.9.1</dd></div>
+    <div><dt>Розмір</dt><dd>0,7 МБ</dd></div>
+    <div><dt>Потрібен</dt><dd>Android 9 або новіший</dd></div>
+  </dl>
+  <div class="card hash">
+    <h3>SHA-256 файлу</h3>
+    <p class="number"><code id="hash">63f3b3bab7450e319704cc8b6c6735ed2dc9ef829aa64d75f846ee729b60ace6</code></p>
+    <button class="pill small" id="copy" type="button" hidden data-done="Скопійовано">Скопіювати</button>
+    <p class="dim">За цим числом можна перевірити, що ваш файл точно такий, як на цій сторінці. На комп’ютері з Windows його показує команда Get-FileHash.</p>
+    <p class="dim">Файл: WallpaperPlaylists-2.9.1.apk</p>
+  </div>
+</section>
+
+<section id="install" class="split" aria-labelledby="t-install">
+  <div class="aside">
+    <h2 id="t-install">Як встановити</h2>
+    <p class="dim">Android обережний із додатками не з магазину, тому першого разу він дещо запитає. На різних телефонах слова можуть трохи відрізнятися.</p>
+  </div>
+  <div>
+    <ol class="steps">
+      <li><h3>Завантажте файл</h3><p>Браузер може попередити, що файл може бути шкідливим. Таке попередження може з’явитися для будь-якого файлу додатка. Якщо ви завантажили його з цієї сторінки, виберіть «усе одно завантажити».</p></li>
+      <li><h3>Відкрийте його</h3><p>Торкніться сповіщення про завершене завантаження або знайдіть файл у папці завантажень.</p></li>
+      <li><h3>Дозвольте браузеру встановлювати додатки</h3><p>Якщо Android скаже, що з цього джерела не можна встановлювати невідомі додатки, відкрийте налаштування, увімкніть «Дозволити з цього джерела» й поверніться назад. Якщо запитання про встановлення не з’явиться, відкрийте файл ще раз.</p></li>
+      <li><h3>Натисніть «Встановити»</h3><p>Google Play Захист може ще не знати цього додатка й запропонувати його перевірити. Можете погодитися. Якщо він скаже, що додаток шкідливий, не встановлюйте його й напишіть мені.</p></li>
+      <li><h3>Вимкніть дозвіл</h3><p>Браузеру він більше не потрібен, тому «Дозволити з цього джерела» можна знову вимкнути. Додаток працюватиме й далі.</p></li>
+    </ol>
+    <p class="note">Щоб оновити додаток, встановіть нову версію поверх старої. Шпалери, плейлисти й налаштування залишаться. Не видаляйте спершу стару версію: разом із нею зникне все збережене.</p>
+  </div>
+</section>
+
+<section id="questions" class="split" aria-labelledby="t-faq">
+  <div class="aside">
+    <h2 id="t-faq">Запитання й відповіді</h2>
+    <p class="dim">Знайшли проблему чи маєте ідею? Напишіть мені: <a href="mailto:wallpaper.playlist@gmail.com">wallpaper.playlist@gmail.com</a></p>
+  </div>
+  <div class="faq">
+    <details><summary>Скільки він коштує?</summary><p>Нічого. У додатку немає реклами й покупок. Якщо він вам подобається, можете <button class="as-link" type="button" popovertarget="tip">підтримати його донатом</button>. Це добровільно й нічого не відкриває: додаток однаковий для всіх.</p></details>
     <details><summary>Шпалери перестали змінюватися. Що робити?</summary><p>Деякі телефони зупиняють додатки у фоні, щоб заощадити заряд. Відкрийте налаштування телефона, знайдіть серед додатків Wallpaper Playlists і дозвольте йому роботу у фоні. Також перевірте в додатку, чи зміну не призупинено й чи не ввімкнено очікування під час енергозбереження.</p></details>
     <details><summary>Навіщо він працює у фоні?</summary><p>Щоб змінити шпалери, коли екран вимикається, і наступні вже були на місці, коли ви його ввімкнете. Android повідомляє про це лише запущеним додаткам. Він працює, лише поки ввімкнено плейлист, і його можна будь-коли призупинити.</p></details>
     <details><summary>Чи бачить додаток усі мої зображення?</summary><p>Ні. Він бачить лише ті зображення, які ви йому дали, і вибрані вами папки. Доступу до інтернету в нього теж немає, тому він нікуди не може їх надіслати.</p></details>
@@ -132,28 +149,19 @@
   </div>
 </section>
 
-<section id="news" aria-labelledby="t-news">
-  <h2 id="t-news">Що нового</h2>
+<section id="news" class="split" aria-labelledby="t-news">
+  <div class="aside"><h2 id="t-news">Що нового</h2></div>
   <div class="news"><article><h3>2.9.1 <span class="date">29 грудня 2026 р.</span></h3><ul><li>Додаток отримав остаточний підпис. Він встановлюється поверх усіх старіших версій.</li></ul></article>
 <article><h3>2.9 <span class="date">29 грудня 2026 р.</span></h3><ul><li>Час у розкладі можна вимкнути, не видаляючи.</li><li>Додаток помічає пошкоджені зображення й не додає їх.</li><li>Додаток попереджає, коли пам’ять телефона заповнена.</li><li>Резервна копія містить і налаштування додатка, наприклад тему й мову.</li></ul></article>
 <article><h3>2.8 <span class="date">29 грудня 2026 р.</span></h3><ul><li>Плейлист може стежити за папкою на телефоні й сам додавати з неї нові зображення.</li></ul></article></div>
 </section>
 
-<section class="pair">
-  <div class="card" id="support">
-    <h2>Підтримати додаток</h2>
-    <p>Wallpaper Playlists безкоштовний і залишиться без реклами. Якщо він вам подобається, можете підтримати його донатом. Це добровільно й нічого не відкриває: додаток однаковий для всіх.</p>
-    <a class="pill" href="https://ko-fi.com/wallpaperplaylists" rel="noopener noreferrer">Підтримати</a>
-    <p class="dim">Відкриється інший сайт із власною політикою конфіденційності.</p>
-    <p>Знайшли проблему чи маєте ідею? Напишіть мені: <a href="mailto:wallpaper.playlist@gmail.com">wallpaper.playlist@gmail.com</a></p>
-  </div>
-  <div class="card" id="privacy">
-    <h2>Приватність</h2>
-    <p>Додаток не збирає даних про вас. У ньому немає облікових записів, реклами й статистики, і він узагалі не має доступу до інтернету. Ваші зображення залишаються на телефоні, якщо ви самі ними не поділитеся чи не збережете їх деінде.</p>
-    <p>На цьому сайті немає файлів cookie й засобів стеження.</p>
-    <a class="pill" href="privacy.html">Прочитати політику конфіденційності</a>
-  </div>
-</section>
+<div class="sheet" id="tip" popover aria-labelledby="t-tip">
+  <h2 id="t-tip">Підтримати додаток</h2>
+  <p>Wallpaper Playlists безкоштовний і залишиться без реклами. Якщо він вам подобається, можете підтримати його донатом. Це добровільно й нічого не відкриває: додаток однаковий для всіх.</p>
+  <div class="ways"><a class="way" href="https://ko-fi.com/wallpaperplaylists" rel="noopener noreferrer"><b>Підтримати</b><span>ko-fi.com</span></a></div>
+  <p class="dim">Відкриється інший сайт із власною політикою конфіденційності.</p>
+</div>
 </main>
 
 <footer>
