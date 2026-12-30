@@ -85,6 +85,10 @@
     });
   }
 
+  // The app leads to #tip, which opens the tips right away.
+  var tip = document.getElementById('tip');
+  if (tip && tip.showPopover && location.hash === '#tip') tip.showPopover();
+
   var copy = document.getElementById('copy');
   if (copy && navigator.clipboard) {
     var label = copy.textContent;
